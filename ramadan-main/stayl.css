@@ -1,0 +1,99 @@
+        /* Asosiy stil */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f7fa;
+            padding: 20px;background: url(https://avatars.mds.yandex.net/i?id=7083865bb99f730950965907c3e3bb9d_l-8497233-images-thumbs&n=13);
+       background-position: center center;
+       background-size: cover;
+       background-repeat: no-repeat;
+          }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            background: url(https://marketplace.canva.com/EAFfUar3ocs/1/0/1600w/canva-blue-elegant-minimalist-3d-ramadan-mubarak-instagram-post-wBJ0Ur3fhcI.jpg);
+       background-position: center center;
+       background-size: cover;
+       background-repeat: no-repeat;
+          }
+        
+        h1 {
+            text-align: center;
+            color: #2c786c;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        /* Jadval stil */
+        .ramadan-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.9em;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .ramadan-table thead tr {
+           
+            color: #ffffff;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .ramadan-table th,
+        .ramadan-table td {
+            padding: 12px 15px;
+            border: 1px solid #dddddd;
+        }
+        
+        .ramadan-table tbody tr {
+            border-bottom: 1px solid #dddddd;
+            text-align: center;
+        }
+        
+        .ramadan-table tbody tr:nth-of-type(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .ramadan-table tbody tr:last-of-type {
+            border-bottom: 2px solid #2c786c;
+        }
+        
+        .ramadan-table tbody tr:hover {
+            background-color: #f1f1f1;
+        }
+        
+        /* Maxsus kunlar uchun stil */
+        .today {
+            background-color: #fff8e1 !important;
+            font-weight: bold;
+        }
+        
+        .sahur-time {
+            color: #2c786c;
+            font-weight: 600;
+        }
+        
+        .iftar-time {
+            color: #f8b400;
+            font-weight: 600;
+        }
+        
+        /* Responsive stil */
+        @media (max-width: 768px) {
+            .ramadan-table {
+                font-size: 0.8em;
+            }
+            
+            .ramadan-table th,
+            .ramadan-table td {
+                padding: 8px 10px;
+            }
+        }
